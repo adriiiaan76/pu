@@ -1,4 +1,4 @@
-
+package Tema2;
  public class EjemploMenu {
 
     public static void main(String[] args) {
@@ -41,12 +41,12 @@
             IO.println("Hasta otro dia");
         }
         default ->{
-            IO.println("opcion incorrecta, elige entre 1,2,3,4")
+            IO.println("opcion incorrecta, elige entre 1,2,3,4");
         }
 
         }
 
-        } while opcion != 4; 
+        } while (opcion != 4); 
 
         
     }

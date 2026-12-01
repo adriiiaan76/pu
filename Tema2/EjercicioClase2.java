@@ -1,4 +1,4 @@
-package tema2;
+package Tema2;
 
 public class EjercicioClase2 {
     public static void main(String[] args) {

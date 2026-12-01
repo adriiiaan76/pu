@@ -1,4 +1,4 @@
-package tema2;
+package Tema2;
 
 public class EjercicioClase1 {
     public static void main(String[] args) {
@@ -15,8 +15,8 @@ public class EjercicioClase1 {
             - "Credenciales incorrectas"
     
         */
-       String use ="usuario"
-       String password = "12345678"
+       String user ="usuario";
+       String password = "12345678";
        String userNew;
        String passwordNew;
 

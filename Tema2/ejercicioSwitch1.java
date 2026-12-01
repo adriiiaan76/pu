@@ -1,4 +1,4 @@
-package tema2;
+package Tema2;
 
 public class ejercicioSwitch1 {
 
@@ -7,6 +7,6 @@ public class ejercicioSwitch1 {
             Lunes,Martes,Miercoles,Jueves,Viernes,Sabado,Domingo
         }
         DiasSemana diasSemana;
-        String diaSemanaStr = IO.readln()
+        String diaSemanaStr = IO.readln();
     }
 }
